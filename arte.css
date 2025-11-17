@@ -1,0 +1,72 @@
+body {
+font-family: Arial, sans-serif;
+background: linear-gradient(to right, #ff4e50, #f9d423);
+text-align: center;
+color: white;
+background-image: url(ar.jpg);
+}
+header {
+background: #222;
+padding: 20px;
+background-color: rgb(0,0,0,0);
+background-image: url(carpa.gif);
+}
+header h1 {
+margin: 0;
+color: #ffcc00;
+}
+header h2 {
+margin: 0;
+color: skyblue;
+}
+header h3 {
+margin: 0;
+color: red;
+}
+header h4 {
+margin: 0;
+color: yellow;
+}
+
+img{
+background: white;
+color: black;
+padding: 30px;
+border-radius: 10px;
+text-align: center;
+width: 300px;
+box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+}
+button {
+background:yellow;
+color: white;
+border: none;
+padding: 10px;
+cursor: pointer;
+border-radius: 5px;
+font-size: 16px;
+}
+button:hover {
+background: yellow;
+transform: scale(1.05);
+}
+a{
+margin: 50px;
+}
+a{
+background: cyan;
+color: white;
+padding: 10px 15px;
+border-radius: 8px;
+text-decoration: none;
+display: inline-block;
+}
+a{
+background: #a84646;
+}
+h3{
+	color:black;
+}
+p{
+	color: yellow;
+}
